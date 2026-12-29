@@ -2,16 +2,16 @@
 
 I'm a 3rd-year B.Tech Computer Science (Data Science) student at **DY Patil International University (DYPIU), Pune**, with a **B.A. (Hons.) in Economics from IGNOU (2026)**. I work at the intersection of **statistical modeling, graph-based machine learning, and end-to-end applied AI**.
 
-Instead of stopping at notebooks, I build systems that ship—from analyzing structural permission graphs across 25,537 Indian FinTech apps to engineering real-time multilingual AI platforms, containerized voice-first prototypes, and full BI pipelines.
+Instead of stopping at notebooks, I build systems that ship-from analyzing structural permission graphs across 25,537 Indian FinTech apps to engineering real-time multilingual AI platforms, containerized voice-first prototypes, and full BI pipelines.
 
 ---
 
 ###  What I'm Focused On
-- **Applied AI & Graph ML** — Community detection (Louvain), entropy-based risk scoring, GraphSAGE, and XGBoost
-- **Data Science & Inference** — Python, R, SQL, Pandas, NumPy, Scikit-learn, probabilistic modeling, and statistical inference
-- **Analytics & BI** — Power BI (DAX, Star Schema, Power Query, Row-Level Security, time intelligence)
-- **Production & Deployment** — FastAPI, Docker, WebRTC, WebSockets, Caddy, GitHub Actions, Streamlit, and reproducible ML pipelines
-- **Currently Exploring** — Randomized algorithms, stochastic processes, network science, and LLM-powered applications
+- **Applied AI & Graph ML** - Community detection (Louvain), entropy-based risk scoring, GraphSAGE, and XGBoost
+- **Data Science & Inference** - Python, R, SQL, Pandas, NumPy, Scikit-learn, probabilistic modeling, and statistical inference
+- **Analytics & BI** - Power BI (DAX, Star Schema, Power Query, Row-Level Security, time intelligence)
+- **Production & Deployment** - FastAPI, Docker, WebRTC, WebSockets, Caddy, GitHub Actions, Streamlit, and reproducible ML pipelines
+- **Currently Exploring** - Randomized algorithms, stochastic processes, network science, and LLM-powered applications
 
 ---
 
